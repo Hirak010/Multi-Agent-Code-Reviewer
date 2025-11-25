@@ -1,0 +1,6 @@
+{
+    "python_path": "src",
+    "graphs": {
+        "agent": "my_agent.graph:graph"
+    }
+}
